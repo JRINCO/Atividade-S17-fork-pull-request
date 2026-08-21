@@ -102,3 +102,11 @@ A atividade será considerada concluída quando o estudante:
 * abrir o Pull Request;
 * apresentar uma descrição adequada da contribuição;
 * responder às solicitações feitas durante o Code Review, quando houver.
+
+* ## Melhorias realizadas
+
+- Melhoria na legibilidade do código.
+- Utilização de nomes de variáveis mais claros.
+- Tratamento do caso em que a lista de notas está vazia.
+- Exibição da média com duas casas decimais.
+- Adição de um comentário explicativo no código.
