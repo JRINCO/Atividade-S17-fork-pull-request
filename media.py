@@ -1,10 +1,20 @@
-notas = [7, 8, 6, 10, 5]
+print("digite 5 notas")
 
-s = 0
+# ao invés de ser 5 notas predefinidas, agora é possível adicionar 5 notas que desejar 
 
-for i in range(len(notas)):
-    s = s + notas[i]
+var1 = int(input(""))
+var2 = int(input(""))
+var3 = int(input(""))
+var4 = int(input(""))
+var5 = int(input(""))
 
-media = s / len(notas)
+y = [var1, var2, var3, var4, var5]
 
-print("Média final:", media)
+x = 0
+
+for i in range(len(y)):
+    x = x + y[i]
+
+M = x / len(y)
+
+print("Média final:", M)
